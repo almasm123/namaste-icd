@@ -1,0 +1,21 @@
+code,name,description
+ICD01,Fever,Elevated body temperature
+ICD02,Headache,Pain in the head
+ICD03,Rheumatoid Arthritis,Chronic inflammatory arthritis
+ICD04,Asthma,Respiratory condition with wheezing
+ICD05,Indigestion,Functional digestive disorder
+ICD06,Diabetes Mellitus,High blood sugar metabolic disorder
+ICD07,Cough,Symptom of respiratory tract irritation
+ICD08,Bleeding Disorder,Abnormal blood loss condition
+ICD09,Vitiligo,Patchy skin depigmentation
+ICD10,Hemorrhoids,Inflamed swollen veins in rectum/anus
+ICD11,Heart Disease,Cardiovascular system disorders
+ICD12,Edema,Abnormal fluid accumulation in tissues
+ICD13,Mental Disorder,Psychological and behavioral conditions
+ICD14,Epilepsy,Neurological seizure disorder
+ICD15,Skin Disease,Dermatological conditions
+ICD16,Eye Disease,Ophthalmic disorders
+ICD17,Ear Disease,Otological conditions
+ICD18,Nose Disease,Rhinological disorders
+ICD19,Mouth Disease,Stomatological conditions
+ICD20,Head Disease,Cranial and neurological disorders

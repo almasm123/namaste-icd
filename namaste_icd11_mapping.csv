@@ -1,0 +1,21 @@
+code_namaste,name,description_namaste,code_icd,description_icd
+AY01,Jwara,Fever and chills (Ayurveda),ICD01,Elevated body temperature
+AY02,Shiroshoola,Headache (Ayurveda),ICD02,Pain in the head
+AY03,Amavata,Rheumatoid arthritis (Ayurveda),ICD03,Chronic inflammatory arthritis
+AY04,Swasa,Asthma or breathing difficulty (Ayurveda),ICD04,Respiratory condition with wheezing
+AY05,Agni Mandya,Indigestion or low digestive fire (Ayurveda),ICD05,Functional digestive disorder
+AY06,Prameha,Diabetes mellitus (Ayurveda),ICD06,High blood sugar metabolic disorder
+AY07,Kasa,Coughing symptom (Ayurveda),ICD07,Symptom of respiratory tract irritation
+AY08,Raktapitta,Bleeding disorder (Ayurveda),ICD08,Abnormal blood loss condition
+AY09,Shvitra,Vitiligo (Ayurveda),ICD09,Patchy skin depigmentation
+AY10,Arsha,Piles/Hemorrhoids (Ayurveda),ICD10,Inflamed swollen veins in rectum/anus
+AY11,Hridroga,Heart disease (Ayurveda),ICD11,Cardiovascular system disorders
+AY12,Shotha,Swelling or edema (Ayurveda),ICD12,Abnormal fluid accumulation in tissues
+AY13,Unmada,Mental disorder (Ayurveda),ICD13,Psychological and behavioral conditions
+AY14,Apasmara,Epilepsy (Ayurveda),ICD14,Neurological seizure disorder
+AY15,Kushtha,Skin diseases (Ayurveda),ICD15,Dermatological conditions
+AY16,Netraroga,Eye diseases (Ayurveda),ICD16,Ophthalmic disorders
+AY17,Karnaroga,Ear diseases (Ayurveda),ICD17,Otological conditions
+AY18,Nasika Roga,Nose diseases (Ayurveda),ICD18,Rhinological disorders
+AY19,Mukharoga,Mouth diseases (Ayurveda),ICD19,Stomatological conditions
+AY20,Shiroroga,Head diseases (Ayurveda),ICD20,Cranial and neurological disorders
